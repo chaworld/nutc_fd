@@ -5,6 +5,8 @@
 
 這是一個專為 **國立臺中科技大學 (NUTC)** 學生設計的隨機食物選擇器。為了解決「今天要在三民校區吃什麼？」或「民生校區附近有什麼好吃的？」這類每日難題，本專案提供了一個直觀且趣味的介面來幫助你做決定。
 
+A random food picker for students at National Taichung University of Science and Technology (NUTC), covering places near the Sanmin and Minsheng campuses.
+
 ## 🌐 線上展示
 
 立即體驗：[https://chaworld.github.io/nutc_fd/](https://chaworld.github.io/nutc_fd/)
